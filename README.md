@@ -48,7 +48,7 @@ are used to establish relationships between the tables and maintain data consist
 
 The database includes information about hospital departments, doctors, patients, appointments, medical records, prescriptions and billing.
 
-**Figure 1 – Hospital Management System Database Tables**
+**Hospital Management System Database Tables**
 
 The screenshot below shows the seven tables created in the hospital management 
 system database using MySQL Workbench. 
@@ -86,7 +86,7 @@ The database contains 103 records in total.
 | **Billing** | 20 |
 | **Total** | **103** |
 
-**Figure 2 – Record Count Verification of All Seven Database Tables.**
+**Record Count Verification of All Seven Database Tables.**
 
 <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/f5ee5024-8ea3-42d5-94a2-de068c8c2ecb" />
 
@@ -171,8 +171,7 @@ Different SQL concepts were used to analyse the hospital database.
 
 • LIMIT to retrieve a limited number of records. 
 
-Figure 12 – Basic Billing Analysis Using Aggregate Functions (SUM, AVG, MAX 
-and MIN). 
+**Basic Billing Analysis Using Aggregate Functions (SUM, AVG, MAX and MIN).**
 
 <img width="940" height="564" alt="image" src="https://github.com/user-attachments/assets/4c874743-c27c-496b-8e5e-40c039af550c" />
 
@@ -181,6 +180,7 @@ and MIN).
 JOINs were used to combine information from related tables. 
 
 Examples: 
+
 • Displayed doctors along with their department names. 
 
 • Displayed patient appointment details with doctor information. 
@@ -198,6 +198,7 @@ Figure 14 – Doctors along with Department Names
 Subqueries were used to answer more detailed questions. 
 
 Examples: 
+
 • Identified patients whose total billing exceeded the average individual bill amount. 
 
 • Identified doctors with the highest number of appointments. 
