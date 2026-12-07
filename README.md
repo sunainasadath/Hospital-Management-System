@@ -39,26 +39,20 @@ The main objectives of this project are:
 cleaning and data analysis. 
 
 # 4. Database Design #
-The database is named hospital_management_system. 
+The database is named hospital_management_system.
 
-Table Name	Description
-departments	Stores hospital department details.
-doctors	Stores doctor information and department details.
-patients	Stores patient personal and registration information.
-appointments	Stores patient appointment details and status.
-medical_records	Stores patient diagnosis and treatment information.
-prescriptions	Stores prescribed medicines and dosage details.
-billing	Stores patient billing amounts and payment information.
+It contains seven related tables. Primary Keys and Foreign Keys 
+are used to establish relationships between the tables and maintain data consistency.
 
-
-It contains seven related tables. Primary Keys and Foreign Keys are used to establish relationships between the tables and maintain data consistency. 
-The database includes information about hospital departments, doctors, patients, 
-appointments, medical records, prescriptions and billing. 
+The database includes information about hospital departments, doctors, patients, appointments, medical records, prescriptions and billing.
 
 **Figure 1 – Hospital Management System Database Tables**
 
 The screenshot below shows the seven tables created in the hospital management 
 system database using MySQL Workbench. 
+
+<img width="886" height="375" alt="image" src="https://github.com/user-attachments/assets/683da739-ca50-4e2d-acde-086130fb86c9" />
+
 
 # 5. Database Tables # 
 Table 
