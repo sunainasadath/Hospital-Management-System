@@ -53,25 +53,16 @@ system database using MySQL Workbench.
 
 <img width="886" height="375" alt="image" src="https://github.com/user-attachments/assets/683da739-ca50-4e2d-acde-086130fb86c9" />
 
-
 # 5. Database Tables # 
-Table 
-Name 
-Description 
-departments 
-Stores hospital department details. 
-doctors 
-Stores doctor information and department details. 
-patients 
-Stores patient personal and registration information. 
-appointments 
-Stores patient appointment details and status. 
-medical_records 
-Stores patient diagnosis and treatment information. 
-prescriptions 
-Stores prescribed medicines and dosage details. 
-billing 
-Stores patient billing amounts and payment information. 
+| Table Name | Description |
+|---|---|
+| **departments** | Stores hospital department details. |
+| **doctors** | Stores doctor information and department details. |
+| **patients** | Stores patient personal and registration information. |
+| **appointments** | Stores patient appointment details and status. |
+| **medical_records** | Stores patient diagnosis and treatment information. |
+| **prescriptions** | Stores prescribed medicines and dosage details. |
+| **billing** | Stores patient billing amounts and payment information. |
 
 Total number of tables: 7 
 
