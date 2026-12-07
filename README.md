@@ -1,10 +1,10 @@
-                                                 # Hospital-Management-System #
+# Hospital-Management-System #
 A Hospital Management System project using MySQL to manage hospital data and perform SQL-based data analysis.
 
 
- 
- 
+
 # 1. Introduction #  
+
 The Hospital Management System is a database project developed using MySQL 
 Workbench. The main purpose of this project is to store, manage and analyse hospital-related information using SQL queries. 
 
@@ -15,6 +15,7 @@ SQL queries are used to explore the data, identify missing values, check duplica
 records and generate useful insights from the database. 
 
 # 2. Project Objectives #
+
 The main objectives of this project are: 
 
 • To create a relational database for hospital management. 
@@ -32,12 +33,14 @@ The main objectives of this project are:
 • To generate meaningful insights from hospital data. 
 
 # 3. Tools and Technologies Used #
+
 **MySQL Workbench:** Used to create the database, tables and execute SQL queries. 
 
 **SQL (Structured Query Language):** Used for database creation, data insertion, data 
 cleaning and data analysis. 
 
 # 4. Database Design #
+
 The database is named hospital_management_system.
 
 It contains seven related tables. Primary Keys and Foreign Keys 
@@ -53,6 +56,7 @@ system database using MySQL Workbench.
 <img width="886" height="375" alt="image" src="https://github.com/user-attachments/assets/683da739-ca50-4e2d-acde-086130fb86c9" />
 
 # 5. Database Tables # 
+
 | Table Name | Description |
 |---|---|
 | **departments** | Stores hospital department details. |
@@ -66,6 +70,7 @@ system database using MySQL Workbench.
 Total number of tables: 7 
 
 # 6. Data Insertion #
+
 Sample fictional data was inserted into all seven tables to perform SQL analysis.
 
 The database contains 103 records in total. 
@@ -86,6 +91,7 @@ The database contains 103 records in total.
 <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/f5ee5024-8ea3-42d5-94a2-de068c8c2ecb" />
 
 # 7. Data Exploration # 
+
 Data exploration was performed to understand the structure and contents of the 
 database. 
 
@@ -107,12 +113,14 @@ The following activities were completed:
 
 
 # 8. Data Cleaning #
+
 Data cleaning was performed to improve data quality and check the consistency of 
 the database. 
 
 The following activities were completed: 
 
 **Missing Value Checking** 
+
 • Checked missing values in all seven tables. 
 
 • Identified missing values in the patient city, department location and doctor's 
@@ -124,6 +132,7 @@ consultation fee.
 consultation fee without changing the original NULL value. 
 
 **Duplicate Checking** 
+
 • Checked duplicate records in all seven tables. 
 
 • No duplicate records were identified in the checks performed. 
@@ -131,6 +140,7 @@ consultation fee without changing the original NULL value.
 No duplicate records were found in any of the seven database tables. 
 
 **Invalid Data Checking** 
+
 • Checked appointment statuses and payment methods. 
 
 • Checked invalid or negative values in relevant numeric fields. 
@@ -142,9 +152,11 @@ No negative consultation fee values were found in the doctors table.
 No missing appointment date values were found in the appointments table. 
 
 # 9. SQL Analysis #
+
 Different SQL concepts were used to analyse the hospital database. 
 
 **9.1 Basic SQL Queries** 
+
 • COUNT() to count records. 
 
 • SUM() to calculate total billing amounts. 
@@ -165,6 +177,7 @@ and MIN).
 <img width="940" height="564" alt="image" src="https://github.com/user-attachments/assets/4c874743-c27c-496b-8e5e-40c039af550c" />
 
 **9.2 JOIN Operations** 
+
 JOINs were used to combine information from related tables. 
 
 Examples: 
@@ -181,6 +194,7 @@ Figure 14 – Doctors along with Department Names
 <img width="940" height="563" alt="image" src="https://github.com/user-attachments/assets/0c0bd11f-1e4a-4e7e-9241-6987cd9c58d6" />
 
 **9.3 Subqueries** 
+
 Subqueries were used to answer more detailed questions. 
 
 Examples: 
@@ -193,6 +207,7 @@ Examples:
 • Compared doctor appointment counts with the average appointment count. 
 
 **9.4 Common Table Expressions (CTEs)**
+
 CTEs were used to simplify complex queries and organise intermediate results. 
 
 Examples: 
@@ -206,6 +221,7 @@ Examples:
 • Calculated total billing amounts for individual patients. 
 
 **9.5 Window Functions** 
+
 Window functions were used to perform calculations across related rows without 
 grouping them into a single result. 
 
@@ -220,9 +236,11 @@ Functions used:
 • LEAD() – Retrieved the next appointment date for each patient. 
 
 # 10. Key Findings and Insights # 
+
 The SQL analysis produced the following findings:
 
 **Patient Analysis** 
+
 • The database contains 15 patients. 
 
 • Male patients: 8. 
@@ -234,6 +252,7 @@ The SQL analysis produced the following findings:
 • Five patients do not have any appointments. 
 
 **Doctor and Appointment Analysis** 
+
 • The database contains 10 doctors across 8 departments. 
 
 • Each doctor has two appointments. 
@@ -245,11 +264,13 @@ The SQL analysis produced the following findings:
 • Cancelled appointments: 3. 
 
 **Medical Analysis** 
+
 • Migraine is the most frequently recorded diagnosis, appearing twice. 
 
 • Paracetamol is the most frequently prescribed medicine, appearing twice. 
 
 **Billing Analysis** 
+
 • Total billing amount: ₹41,250. 
 
 • Average bill amount: ₹2,062.50. 
@@ -265,6 +286,7 @@ The SQL analysis produced the following findings:
 • Unpaid billing amount: ₹5,700. 
 
 **Payment Method Analysis** 
+
 • Card payments: ₹16,800. 
 
 • UPI payments: ₹12,900. 
@@ -272,6 +294,7 @@ The SQL analysis produced the following findings:
 • Cash payments: ₹11,550. 
 
 **Department-wise Billing** 
+
 • Neurology: ₹9,400. 
 
 • Cardiology: ₹8,100. 
@@ -292,12 +315,12 @@ The SQL analysis produced the following findings:
 represent only the amount collected by the hospital.** 
 
 # 11. Conclusion # 
+
 The Hospital Management System project provided practical experience in database 
 creation, data exploration, data cleaning and SQL-based data analysis. 
+
 Through this project, I gained hands-on experience working with relational databases 
-and applying SQL concepts such as JOINs, subqueries, CTEs, aggregate functions and 
-window functions. 
-The project helped me understand how SQL can be used to organise hospital 
-information, analyse operational data and generate meaningful insights to support 
-decision-making. 
-19 
+and applying SQL concepts such as JOINs, subqueries, CTEs, aggregate functions and window functions. 
+
+The project helped me understand how SQL can be used to organise hospital information, 
+analyse operational data and generate meaningful insights to support decision-making. 
