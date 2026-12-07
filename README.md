@@ -51,7 +51,10 @@ The screenshot below shows the seven tables created in the hospital management
 system database using MySQL Workbench. 
 
 # 5. Database Tables # 
-Table Name Description departments 
+Table 
+Name 
+Description 
+departments 
 Stores hospital department details. 
 doctors 
 Stores doctor information and department details. 
@@ -65,10 +68,12 @@ prescriptions
 Stores prescribed medicines and dosage details. 
 billing 
 Stores patient billing amounts and payment information. 
+
 Total number of tables: 7 
-3 
-6. Data Insertion 
-Sample fictional data was inserted into all seven tables to perform SQL analysis. 
+
+# 6. Data Insertion #
+Sample fictional data was inserted into all seven tables to perform SQL analysis.
+
 The database contains 103 records in total. 
 Table Name 
 Number of Records 
@@ -88,23 +93,34 @@ Billing
 20 
 Total             
 103 
-Figure 2 – Record Count Verification of All Seven Database Tables. 
-4 
-7. Data Exploration 
+
+**Figure 2 – Record Count Verification of All Seven Database Tables.**
+
+# 7. Data Exploration # 
 Data exploration was performed to understand the structure and contents of the 
 database. 
+
 The following activities were completed: 
+
 • Checked the total number of records in each table. 
+
 • Analysed the distribution of male and female patients. 
+
 • Analysed patient registrations by city and month. 
+
 • Counted doctors in each department. 
+
 • Analysed appointment counts and appointment statuses. 
+
 • Identified the most common diagnoses and prescribed medicines. 
+
 • Analysed billing amounts by payment method and payment status. 
-Figure 3 – Patient Gender Distribution Analysis 
-5 
-Figure 4 – Appointment Status Distribution Analysis 
-8. Data Cleaning 
+
+**Figure 3 – Patient Gender Distribution Analysis**
+
+**Figure 4 – Appointment Status Distribution Analysis**
+
+# 8. Data Cleaning #
 Data cleaning was performed to improve data quality and check the consistency of 
 the database. 
 The following activities were completed: 
