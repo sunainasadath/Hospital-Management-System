@@ -41,6 +41,16 @@ cleaning and data analysis.
 # 4. Database Design #
 The database is named hospital_management_system. 
 
+Table Name	Description
+departments	Stores hospital department details.
+doctors	Stores doctor information and department details.
+patients	Stores patient personal and registration information.
+appointments	Stores patient appointment details and status.
+medical_records	Stores patient diagnosis and treatment information.
+prescriptions	Stores prescribed medicines and dosage details.
+billing	Stores patient billing amounts and payment information.
+
+
 It contains seven related tables. Primary Keys and Foreign Keys are used to establish relationships between the tables and maintain data consistency. 
 The database includes information about hospital departments, doctors, patients, 
 appointments, medical records, prescriptions and billing. 
