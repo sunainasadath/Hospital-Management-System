@@ -5,7 +5,7 @@ A Hospital Management System project using MySQL to manage hospital data and per
                                                        HOSPITAL MANAGEMENT SYSTEM 
  
  
-**1. Introduction**  
+# 1. Introduction #  
 The Hospital Management System is a database project developed using MySQL 
 Workbench. The main purpose of this project is to store, manage and analyse 
 hospital-related information using SQL queries. 
