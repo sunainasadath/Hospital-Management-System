@@ -70,26 +70,21 @@ Total number of tables: 7
 Sample fictional data was inserted into all seven tables to perform SQL analysis.
 
 The database contains 103 records in total. 
-Table Name 
-Number of Records 
-Departments 
-8 
-Doctors              
-10 
-Patients 
-15 
-Appointments              
-20 
-Medical Records 
-15 
-Prescriptions              
-15 
-Billing 
-20 
-Total             
-103 
+
+| Table Name | Number of Records |
+|---|---:|
+| **Departments** | 8 |
+| **Doctors** | 10 |
+| **Patients** | 15 |
+| **Appointments** | 20 |
+| **Medical Records** | 15 |
+| **Prescriptions** | 15 |
+| **Billing** | 20 |
+| **Total** | **103** |
 
 **Figure 2 – Record Count Verification of All Seven Database Tables.**
+
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/f5ee5024-8ea3-42d5-94a2-de068c8c2ecb" />
 
 # 7. Data Exploration # 
 Data exploration was performed to understand the structure and contents of the 
@@ -111,165 +106,193 @@ The following activities were completed:
 
 • Analysed billing amounts by payment method and payment status. 
 
-**Figure 3 – Patient Gender Distribution Analysis**
-
-**Figure 4 – Appointment Status Distribution Analysis**
 
 # 8. Data Cleaning #
 Data cleaning was performed to improve data quality and check the consistency of 
 the database. 
+
 The following activities were completed: 
-Missing Value Checking 
+
+**Missing Value Checking** 
 • Checked missing values in all seven tables. 
+
 • Identified missing values in the patient city, department location and doctor's 
 consultation fee. 
+
 • Updated the missing patient city and department location with 'Not Available'. 
+
 • Used the COALESCE function to display 'Not Available' for the doctor's missing 
 consultation fee without changing the original NULL value. 
-6 
-7 
- 
- 
- 
-Figure 5 – Missing Values Identification and Checking. 
-Figure 6 – Displaying Not Available Values in Patients, Departments and 
-Doctors Tables. 
-Duplicate Checking 
+
+**Duplicate Checking** 
 • Checked duplicate records in all seven tables. 
+
 • No duplicate records were identified in the checks performed. 
-Figure 7 – Duplicate Records Verification Across All Seven Tables. 
+
 No duplicate records were found in any of the seven database tables. 
-8 
-Invalid Data Checking 
+
+**Invalid Data Checking** 
 • Checked appointment statuses and payment methods. 
+
 • Checked invalid or negative values in relevant numeric fields. 
+
 • Checked date-related conditions and other relevant data values. 
-Figure 8 – Verification of Payment Status Values. 
-9 
-10 
+
+No negative consultation fee values were found in the doctors table.
  
-Figure 9 –  Verification of Payment Method Values. 
- 
- 
-Figure 10 – Verification of Negative Consultation Fee Records. 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-No negative consultation fee values were found in the doctors table. 
- 
- 
- 
- 
-Figure 11 – Verification of Missing Appointment Dates. 
 No missing appointment date values were found in the appointments table. 
-9. SQL Analysis 
+
+# 9. SQL Analysis #
 Different SQL concepts were used to analyse the hospital database. 
-9.1 Basic SQL Queries 
+
+**9.1 Basic SQL Queries** 
 • COUNT() to count records. 
+
 • SUM() to calculate total billing amounts. 
+
 • AVG() to calculate average billing amounts. 
+
 • MAX() and MIN() to identify the highest and lowest bills. 
+
 • GROUP BY to summarise data. 
+
 • ORDER BY to sort results. 
+
 • LIMIT to retrieve a limited number of records. 
-11 
+
 Figure 12 – Basic Billing Analysis Using Aggregate Functions (SUM, AVG, MAX 
 and MIN). 
-Figure 13 – Billing Analysis Using COUNT, GROUP BY, ORDER BY and LIMIT. 
-12 
-9.2 JOIN Operations 
+
+<img width="940" height="564" alt="image" src="https://github.com/user-attachments/assets/4c874743-c27c-496b-8e5e-40c039af550c" />
+
+**9.2 JOIN Operations** 
 JOINs were used to combine information from related tables. 
+
 Examples: 
 • Displayed doctors along with their department names. 
+
 • Displayed patient appointment details with doctor information. 
+
 • Analysed billing amounts by hospital department. 
+
 • Used LEFT JOIN to identify patients without appointments. 
+
 Figure 14 – Doctors along with Department Names 
-13 
-Figure 15 – Displaying Doctor Details with Department Names Using INNER 
-JOIN. 
-9.3 Subqueries 
+
+<img width="940" height="563" alt="image" src="https://github.com/user-attachments/assets/0c0bd11f-1e4a-4e7e-9241-6987cd9c58d6" />
+
+**9.3 Subqueries** 
 Subqueries were used to answer more detailed questions. 
+
 Examples: 
-• Identified patients whose total billing exceeded the average individual bill 
-amount. 
+• Identified patients whose total billing exceeded the average individual bill amount. 
+
 • Identified doctors with the highest number of appointments. 
+
 • Identified the patient with the highest total billing amount. 
+
 • Compared doctor appointment counts with the average appointment count. 
-14 
-Figure 16 – Patient with Highest Total Billing 
-9.4 Common Table Expressions (CTEs) 
+
+**9.4 Common Table Expressions (CTEs)**
 CTEs were used to simplify complex queries and organise intermediate results. 
+
 Examples: 
+
 • Created a doctor appointment summary. 
+
 • Summarised billing amounts by payment status. 
+
 • Analysed monthly billing amounts. 
+
 • Calculated total billing amounts for individual patients. 
-15 
-Figure 17 – Patient Billing Summary Using CTE 
-9.5 Window Functions 
+
+**9.5 Window Functions** 
 Window functions were used to perform calculations across related rows without 
 grouping them into a single result. 
+
 Functions used: 
+
 • ROW_NUMBER() – Assigned serial numbers to appointment records. 
-• RANK() – Ranked doctors by appointment count and patients by total billing 
-amount. 
+
+• RANK() – Ranked doctors by appointment count and patients by total billing amount.
+
 • LAG() – Retrieved the previous appointment date for each patient. 
+
 • LEAD() – Retrieved the next appointment date for each patient. 
-16 
-Figure 18 – Ranking Patients by Total Billing Amount Using RANK () Window 
-Function. 
-10. Key Findings and Insights 
-The SQL analysis produced the following findings: 
-Patient Analysis 
+
+# 10. Key Findings and Insights # 
+The SQL analysis produced the following findings:
+
+**Patient Analysis** 
 • The database contains 15 patients. 
+
 • Male patients: 8. 
-• Female patients: 7. 
-• Ten patients have two appointments each. 
+
+• Female patients: 7
+. 
+• Ten patients have two appointments each.
+
 • Five patients do not have any appointments. 
-Doctor and Appointment Analysis 
+
+**Doctor and Appointment Analysis** 
 • The database contains 10 doctors across 8 departments. 
+
 • Each doctor has two appointments. 
+
 • Completed appointments: 12. 
-17 
+
 • Pending appointments: 5. 
+
 • Cancelled appointments: 3. 
-Medical Analysis 
+
+**Medical Analysis** 
 • Migraine is the most frequently recorded diagnosis, appearing twice. 
+
 • Paracetamol is the most frequently prescribed medicine, appearing twice. 
-Billing Analysis 
+
+**Billing Analysis** 
 • Total billing amount: ₹41,250. 
+
 • Average bill amount: ₹2,062.50. 
+
 • Highest bill amount: ₹3,500. 
+
 • Lowest bill amount: ₹1,000. 
+
 • Paid billing amount: ₹25,750. 
+
 • Pending billing amount: ₹9,800. 
+
 • Unpaid billing amount: ₹5,700. 
-Payment Method Analysis 
+
+**Payment Method Analysis** 
 • Card payments: ₹16,800. 
+
 • UPI payments: ₹12,900. 
+
 • Cash payments: ₹11,550. 
-Department-wise Billing 
+
+**Department-wise Billing** 
 • Neurology: ₹9,400. 
+
 • Cardiology: ₹8,100. 
+
 • Gynecology: ₹6,200. 
+
 • Pediatrics: ₹4,700. 
+
 • Orthopedics: ₹3,800. 
+
 • Dermatology: ₹3,700. 
+
 • ENT: ₹3,250. 
+
 • General Medicine: ₹2,100. 
-18 
-Note: Total billing amount includes Paid, Pending and Unpaid bills. It does not 
-represent only the amount collected by the hospital. 
-11. Conclusion 
+
+**Note: Total billing amount includes Paid, Pending and Unpaid bills. It does not 
+represent only the amount collected by the hospital.** 
+
+# 11. Conclusion # 
 The Hospital Management System project provided practical experience in database 
 creation, data exploration, data cleaning and SQL-based data analysis. 
 Through this project, I gained hands-on experience working with relational databases 
