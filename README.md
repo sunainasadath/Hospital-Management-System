@@ -189,7 +189,7 @@ Examples:
 
 • Used LEFT JOIN to identify patients without appointments. 
 
-Figure 14 – Doctors along with Department Names 
+**Doctors along with Department Names** 
 
 <img width="940" height="563" alt="image" src="https://github.com/user-attachments/assets/0c0bd11f-1e4a-4e7e-9241-6987cd9c58d6" />
 
