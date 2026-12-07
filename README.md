@@ -17,33 +17,41 @@ records and generate useful insights from the database.
 
 # 2. Project Objectives #
 The main objectives of this project are: 
+
 • To create a relational database for hospital management. 
+
 • To store patient, doctor and hospital-related information. 
+
 • To establish relationships between tables using Primary Keys and Foreign Keys. 
+
 • To perform data exploration and data cleaning. 
+
 • To analyse appointments, medical records and billing information. 
+
 • To use SQL concepts such as JOINs, subqueries, CTEs and window functions. 
+
 • To generate meaningful insights from hospital data. 
 
 # 3. Tools and Technologies Used #
 **MySQL Workbench:** Used to create the database, tables and execute SQL queries. 
+
 **SQL (Structured Query Language):** Used for database creation, data insertion, data 
 cleaning and data analysis. 
 
 # 4. Database Design #
 The database is named hospital_management_system. 
-It contains seven related tables. Primary Keys and Foreign Keys are used to establish 
-relationships between the tables and maintain data consistency. 
+
+It contains seven related tables. Primary Keys and Foreign Keys are used to establish relationships between the tables and maintain data consistency. 
 The database includes information about hospital departments, doctors, patients, 
 appointments, medical records, prescriptions and billing. 
 
-Figure 1 – Hospital Management System Database Tables 
+**Figure 1 – Hospital Management System Database Tables**
+
 The screenshot below shows the seven tables created in the hospital management 
 system database using MySQL Workbench. 
-5. Database Tables 
-Table Name 
-Description 
-departments 
+
+# 5. Database Tables # 
+Table Name Description departments 
 Stores hospital department details. 
 doctors 
 Stores doctor information and department details. 
