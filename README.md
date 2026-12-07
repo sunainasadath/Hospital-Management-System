@@ -6,13 +6,14 @@ A Hospital Management System project using MySQL to manage hospital data and per
  
  
 # 1. Introduction #  
-The Hospital Management System is a database project developed using MySQL Workbench. 
+The Hospital Management System is a database project developed using MySQL 
+Workbench. The main purpose of this project is to store, manage and analyse hospital-related information using SQL queries. 
 
-The main purpose of this project is to store, manage and analyse hospital-related information using SQL queries. 
+The project contains information about patients, doctors, hospital departments, 
+appointments, medical records, prescriptions and billing. 
 
-The project contains information about patients, doctors, hospital departments, appointments, medical records, prescriptions and billing. 
-
-SQL queries are used to explore the data, identify missing values, check duplicate records and generate useful insights from the database. 
+SQL queries are used to explore the data, identify missing values, check duplicate 
+records and generate useful insights from the database. 
 
 # 2. Project Objectives #
 The main objectives of this project are: 
